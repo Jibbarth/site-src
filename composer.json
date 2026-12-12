@@ -38,7 +38,7 @@
         "symfony/string": "^7.3.4 || ^8.0",
         "symfony/twig-bridge": "^7.3.6 || ^8.0",
         "symfony/twig-bundle": "^7.3.4 || ^8.0",
-        "symfony/ux-icons": "^2.31",
+        "symfony/ux-icons": "^3.9",
         "symfony/ux-lazy-image": "^2.31",
         "symfony/ux-turbo": "^2.31",
         "symfony/ux-twig-component": "^2.32",
